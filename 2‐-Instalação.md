@@ -32,7 +32,7 @@ Todas as entradas seram vinculadas a usuário ID 1
 
 ## Ambiente de produção
 
-Este é um **exemplo** de passos que você seguir para colocar a aplicação em produção.
+Este é um **exemplo** de passos a conseguir para a aplicação executar em produção. Fique a vontade para fazer do seu jeito.
 
 1. Seguir os passos listados na seção 'Configuração inicial da aplicação'.
 2. Neste [post](https://avds.eti.br/programacao/postgresql-em-producao/451/) dou algumas dicas de como configurar o banco de dados com segurança em Produção.
