@@ -9,11 +9,6 @@ Toda a documentação da ferramenta você encontra aqui.
 * [CakePHP 4](https://book.cakephp.org/4/en/index.html)
 * [PostgresSQL](https://www.postgresql.org/) (recomendado)
 * [Bootstrap 5.0](https://getbootstrap.com/docs/5.0/getting-started/introduction/)
-* [Bootstrap Icons](https://icons.getbootstrap.com/)
-* [Fontawesome](https://fontawesome.com/)
-* [EasyTimer.js](https://albert-gonzalez.github.io/easytimer.js/)
-* [phpDocumentor](https://docs.phpdoc.org/)
-
 
 # Documentação auxiliar
 
