@@ -14,3 +14,10 @@ Toda a documentação da ferramenta você encontra aqui.
 
 * Os artefatos gerados durante o desenvolvimento estão na pasta `artefatos/`
 * Todo o código é documentado utilizando o padrão do phpDocumentor
+
+# OWASP
+
+São aplicadas as recomendações de segurança da OWASP. Na pasta `artefatos/` contem os relatórios da aplicação.
+Abaixo está um lista do que já foi implementado:
+
+* [OWASP Top Ten](https://owasp.org/www-project-top-ten/) - 30% aplicado no projeto
