@@ -18,6 +18,6 @@ Toda a documentação da ferramenta você encontra aqui.
 # OWASP
 
 São aplicadas as recomendações de segurança da OWASP. Na pasta `artefatos/` contem os relatórios da aplicação.
-Abaixo está um lista do que já foi implementado:
+Abaixo está o status da implementação:
 
 * [OWASP Top Ten 2021](https://owasp.org/www-project-top-ten/) - 30% aplicado no projeto
