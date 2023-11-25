@@ -1,6 +1,6 @@
 # Bem vindo ao KeyAnyWhere!
 
-Toda a documentação da ferramenta você encontra aqui.
+Toda a documentação do KAW você encontra aqui.
 
 
 # Principais tecnologias utilizadas
