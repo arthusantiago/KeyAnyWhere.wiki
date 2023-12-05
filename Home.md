@@ -20,4 +20,4 @@ Toda a documentação do KAW você encontra aqui.
 São aplicadas as recomendações de segurança da OWASP. Na pasta `artefatos/` contem os relatórios da aplicação.
 Abaixo está o status da implementação:
 
-* [OWASP Top Ten 2021](https://owasp.org/www-project-top-ten/) - 50% aplicado no projeto
+* [OWASP Top Ten 2021](https://owasp.org/www-project-top-ten/) - 60% aplicado no projeto
