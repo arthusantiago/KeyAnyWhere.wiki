@@ -2,6 +2,7 @@
 
 Toda a documentação do KAW você encontra aqui.
 
+Atualmente a ferramenta está em versão **BETA**.
 
 # Principais tecnologias utilizadas
 
