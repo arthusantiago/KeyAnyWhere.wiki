@@ -1,8 +1,6 @@
 # Bem vindo ao KeyAnyWhere!
 
-Toda a documentação do KAW você encontra aqui.
-
-Atualmente a ferramenta está em versão **BETA**.
+Toda a documentação do KAW você encontra aqui. Atualmente a ferramenta está em versão **BETA**.
 
 # Principais tecnologias utilizadas
 
