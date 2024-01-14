@@ -2,7 +2,7 @@
 
 Toda a documentação do KAW você encontra aqui. Atualmente a ferramenta está em versão **BETA**.
 
-# Pesquisa de satisfação
+## Pesquisa de satisfação
 
 Por favor, responda a pesquisa de satisfação, ela é rápida. Vai me ajudar muito a melhorar a ferramenta e no TCC.
 
