@@ -2,6 +2,12 @@
 
 Toda a documentação do KAW você encontra aqui. Atualmente a ferramenta está em versão **BETA**.
 
+# Pesquisa de satisfação
+
+Por favor, responda a pesquisa de satisfação, ela é rápida. Vai me ajudar muito a melhorar a ferramenta e no TCC.
+
+[Responder pesquisa](https://docs.google.com/forms/d/e/1FAIpQLSdFOKGfRWYIRdJcH3Zvi4947GLwipajLjXW5Fa2FdnlG78V3w/viewform?usp=sf_link)
+
 # Principais tecnologias utilizadas
 
 * [PHP 8.1](https://www.php.net/releases/8.1/en.php)
