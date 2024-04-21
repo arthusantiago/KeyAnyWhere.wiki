@@ -30,6 +30,12 @@ Execute as Seeds na ordem:
 3. `php bin/cake.php migrations seed --seed=EntradasSeed`
 Todas as entradas seram vinculadas a usuário ID 1
 
+### Minificação de assets
+
+Ao fazer modificações nos arquivos `.js` e `.css`, você deve executar via CLI, a ferramenta interna de minificação:
+
+`composer run-script minificar-assets`
+
 ## Ambiente de produção
 
 Este é um **exemplo** de passos a conseguir para a aplicação executar em produção. Fique a vontade para fazer do seu jeito.
