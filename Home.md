@@ -1,11 +1,12 @@
 # Bem vindo ao KeyAnyWhere!
 
-Toda a documentação do KAW você encontra aqui. Atualmente a ferramenta está em versão **BETA**.
+O KeyAnyWhere é pensado para ser uma o chaveiro pessoal ou familiar, onde possa gerenciar suas informações mais sensíveis. Tendo acesso claro a como a ferramenta trabalha e se ela se adequa ao seu nível de risco. 
+
+## Avisos legais
+Se for utiliza para fins comerciais, fica o nosso alerta sobre **sua responsabilidade** da devida aplicação da [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm). Os desenvolvedores do projeto se isentão totalmente de qualquer sanção legal, decorrente de alguma pratica indevida do uso da ferramenta. Leia nossa [Licença de uso](https://github.com/arthusantiago/KeyAnyWhere/blob/main/README.md).
 
 ## Pesquisa de satisfação
-
-Por favor, responda a pesquisa de satisfação, ela é rápida. Vai me ajudar muito a melhorar a ferramenta e no TCC.
-
+Por favor, responda a pesquisa de satisfação, ela é rápida. Vai me ajudar muito a melhorar a ferramenta.
 [Responder pesquisa](https://docs.google.com/forms/d/e/1FAIpQLSdFOKGfRWYIRdJcH3Zvi4947GLwipajLjXW5Fa2FdnlG78V3w/viewform?usp=sf_link)
 
 # Principais tecnologias utilizadas
