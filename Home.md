@@ -1,19 +1,17 @@
 # Bem vindo ao KeyAnyWhere!
 
-O KeyAnyWhere é pensado para ser uma o chaveiro pessoal ou familiar, onde possa gerenciar suas informações mais sensíveis. Tendo acesso claro a como a ferramenta trabalha e se ela se adequa ao seu nível de risco. 
+O KAW é um gerenciador de credenciais de acesso como usuário, senha ou informações sensíveis. Com foco nas funcionalidades essenciais, ele é ideal para um uso pessoal ou familiar. Para utilizá-lo você deve baixa-lo e executar na sua infraestrutura. Fique tranquilo, os [requisitos mínimos](https://github.com/arthusantiago/KeyAnyWhere/wiki/1%E2%80%90-Requisitos-m%C3%ADnimos) são bem acessíveis.
 
-## Avisos legais
-Se for utiliza para fins comerciais, fica o nosso alerta sobre **sua responsabilidade** da devida aplicação da [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm). Os desenvolvedores do projeto se isentão totalmente de qualquer sanção legal, decorrente de alguma pratica indevida do uso da ferramenta. Leia nossa [Licença de uso](https://github.com/arthusantiago/KeyAnyWhere/blob/main/LICENSE).
+Para entender a origem, princípios do projeto e acessar o ambiente de demonstração, entre nosso site [keyanywhere.com.br](https://keyanywhere.com.br/).
 
 ## Pesquisa de satisfação
-Por favor, responda a pesquisa de satisfação, ela é rápida. Vai me ajudar muito a melhorar a ferramenta.
-[Responder pesquisa](https://docs.google.com/forms/d/e/1FAIpQLSdFOKGfRWYIRdJcH3Zvi4947GLwipajLjXW5Fa2FdnlG78V3w/viewform?usp=sf_link)
+Por favor responda a nossa [pesquisa de satisfação](https://docs.google.com/forms/d/e/1FAIpQLSdFOKGfRWYIRdJcH3Zvi4947GLwipajLjXW5Fa2FdnlG78V3w/viewform?usp=sf_link). Ela é rápida e vai me ajudar a melhorar a ferramenta.
 
 # Principais tecnologias utilizadas
 
 * [PHP 8.1](https://www.php.net/releases/8.1/en.php)
 * [CakePHP 4](https://book.cakephp.org/4/en/index.html)
-* [PostgresSQL](https://www.postgresql.org/) (fortemente recomendado)
+* [PostgresSQL](https://www.postgresql.org/) (recomendado)
 * [Bootstrap 5.0](https://getbootstrap.com/docs/5.0/getting-started/introduction/)
 
 # Documentação auxiliar
@@ -27,3 +25,6 @@ São aplicadas as recomendações de segurança da OWASP. Na pasta `artefatos/` 
 Abaixo está o status da implementação:
 
 * [OWASP Top Ten 2021](https://owasp.org/www-project-top-ten/) - 70% aplicado no projeto
+
+## Avisos legais
+Se for utiliza para fins comerciais, fica o alerta sobre **sua responsabilidade** da devida aplicação da [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm). Os desenvolvedores do projeto se isentão totalmente de qualquer sanção legal, decorrente de alguma pratica indevida do uso da ferramenta. Leia nossa [licença de uso](https://github.com/arthusantiago/KeyAnyWhere/blob/main/LICENSE).
