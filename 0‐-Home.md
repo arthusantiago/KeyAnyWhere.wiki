@@ -24,7 +24,7 @@ Por favor responda a nossa [pesquisa de satisfação](https://docs.google.com/fo
 São aplicadas as recomendações de segurança da OWASP. Na pasta `artefatos/` contem os relatórios da aplicação.
 Abaixo está o status da implementação:
 
-* [OWASP Top Ten 2021](https://owasp.org/www-project-top-ten/) - 80% aplicado no projeto
+* [OWASP Top Ten 2021](https://owasp.org/Top10/A01_2021-Broken_Access_Control/) - 80% aplicado no projeto
 
 # Doações
 
