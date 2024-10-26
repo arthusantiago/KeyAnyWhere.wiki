@@ -1,7 +1,7 @@
 Esses são os requisitos mínimos de hardware para a ferramenta funcionar:
 
 * Memória RAM: >= 5MB
-* Uso de espaço em disco: 235MB
+* Uso de espaço em disco: 260MB
 * CPU: 1 Núcleo
 
 ## Dica para quem usa AWS
