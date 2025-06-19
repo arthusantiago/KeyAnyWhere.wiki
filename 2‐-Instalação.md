@@ -5,7 +5,9 @@ Esses passos devem ser seguidos no ambiente de desenvolvimento ou produção, pa
 1. Instale os [requisitos](https://book.cakephp.org/4/en/installation.html#installation) do CakePHP 4.
 2. Instale o gerenciador de dependências [composer](https://getcomposer.org/download/).
 3. Baixe o projeto: `git clone https://github.com/arthusantiago/KeyAnyWhere.git`
-4. Instale as dependências: `composer install`
+4. Instale as dependências:
+    - Ambiente de desenvolvimento: `composer install`
+    - Ambiente de produção: `composer install --no-dev`
 5. Instale o SGBD de sua preferência e a extensão PDO dele no PHP. Recomendo o Postgres e nesse [post](https://avds.eti.br/redes-de-computadores/linux/como-instalar-o-postgre-e-agadmin-no-linux/217/) ensino como instalar.
 6. Crie banco de dados que será usado.
 
