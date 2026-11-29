@@ -15,13 +15,14 @@ Esses passos devem ser seguidos no ambiente de desenvolvimento ou produção, pa
 
 Essas são as configurações necessárias para executar o projeto no ambiente de desenvolvimento.
 
-1. Na pasta `config/`, crie o arquivo `config/app.php` copiando o conteúdo do arquivo `config/app.exemple.php`. No começo do arquivo você deve fazer o import da classe do SGBD escolhido.
-2. Como estamos em ambiente de desenvolvimento, podemos criar o arquivo `config/app_local.php` copiado o conteúdo do arquivo `config/app_local.exemplo.php`. As configurações que estiverem nele irão sobrescrever o arquivo `config/app.php`.
-3. No arquivo `config/app_local.php`, na propriedade `Datasources`, você deve inserir as configurações do banco de dados. A [documentação](https://book.cakephp.org/4/en/quickstart.html#database-configuration) do CakePHP é uma boa ajuda nessa parte.
-4. Na pasta `config/`, crie o arquivo `.env` a partir do arquivo `config/.env.example`. Esse arquivo deve conter as variáveis de ambiente que são utilizadas pela aplicação no **ambiente de desenvolvimento**. Os segredos vêm vazios no exemplo: preencha `SECURITY_SALT`, `KEY_CRIPTOGRAFIC` e `CONFIG_INICIAL_TOKEN` com valores gerados por você (seção 'Gerando chaves de segurança').
-5. Execute as migrations do BD: `php bin/cake.php migrations migrate`
-6. Você pode utilizar o servidor WEB interno do CakePHP para executar o projeto: `php bin/cake.php server`
-7. No primeiro acesso, abra `http://localhost:8765/users/config-inicial?token=<CONFIG_INICIAL_TOKEN>` (troque `<CONFIG_INICIAL_TOKEN>` pelo valor do seu `.env`) para seguir o tutorial inicial. Veja a seção 'Token da configuração inicial'.
+O arquivo `config/app.php` faz parte do código e é versionado: **não o altere**. Toda configuração que precisar ser mudada na sua instalação vai no `config/app_local.php`, que não é versionado e sobrescreve o `config/app.php`.
+
+1. Na pasta `config/`, crie o arquivo `config/app_local.php` copiando o conteúdo do arquivo `config/app_local.example.php`.
+2. O `config/app_local.php` lê os dados do banco de dados (`Datasources`) das variáveis de ambiente `DB_DEFAULT_*` e `DB_TEST_*` do `.env` (passo abaixo). Para outra configuração, sobrescreva a chave dela no `config/app_local.php`. A [documentação](https://book.cakephp.org/5/en/development/configuration.html) do CakePHP é uma boa ajuda nessa parte.
+3. Na pasta `config/`, crie o arquivo `.env` a partir do arquivo `config/.env.example`. Esse arquivo deve conter as variáveis de ambiente que são utilizadas pela aplicação no **ambiente de desenvolvimento**. Os segredos vêm vazios no exemplo: preencha `SECURITY_SALT`, `KEY_CRIPTOGRAFIC` e `CONFIG_INICIAL_TOKEN` com valores gerados por você (seção 'Gerando chaves de segurança').
+4. Execute as migrations do BD: `php bin/cake.php migrations migrate`
+5. Você pode utilizar o servidor WEB interno do CakePHP para executar o projeto: `php bin/cake.php server`
+6. No primeiro acesso, abra `http://localhost:8765/users/config-inicial?token=<CONFIG_INICIAL_TOKEN>` (troque `<CONFIG_INICIAL_TOKEN>` pelo valor do seu `.env`) para seguir o tutorial inicial. Veja a seção 'Token da configuração inicial'.
 
 ### Dados para testes
 
@@ -49,11 +50,10 @@ Este é um **exemplo** de passos a conseguir para a aplicação executar em prod
 4. **É OBRIGATÓRIO** que você configure o SSL/TLS no seu domínio. Nesse [post](https://avds.eti.br/programacao/instalando-o-apache2-e-configurando-ssl-tls/399/) eu ensino como fazer isso.
 5. Configure variáveis de ambiente.
 Há diferentes maneiras de criá-las, uma delas é criar as variaveis dentro do Apache. [post](https://avds.eti.br/programacao/configurando-variaveis-de-ambiente-no-apache/411/)
-Para gerar as chaves de segurança (`SECURITY_SALT`, `KEY_CRIPTOGRAFIC` e `CONFIG_INICIAL_TOKEN`), leia a seção 'Gerando chaves de segurança'. Leia o arquivo de configuração `config/app.php` e veja quais variáveis são utilizadas na função `env()`.
+Para gerar as chaves de segurança (`SECURITY_SALT`, `KEY_CRIPTOGRAFIC` e `CONFIG_INICIAL_TOKEN`), leia a seção 'Gerando chaves de segurança'. Leia os arquivos `config/app.php` e `config/app_local.php` e veja quais variáveis são utilizadas na função `env()`. Uma configuração que não vem de variável de ambiente é mudada no `config/app_local.php` (crie a partir do `config/app_local.example.php`), nunca no `config/app.php`.
 6. Executando a CLI do CakePHP em produção.
 Dependendo de como você configura as variáveis de ambiente, a CLI do CakePHP não consegue enxerga-lás.
-Dentro do arquivo `config/app.php`, você precisa passar como segundo parâmetro da função `env()` o valor da variável de ambiente, exemplo: `env('MINHA_VAR_AMB', 'valorDaVarAmb')`.
-Isso deve ser feito **temporariamente**, somente durante o processo de deploy. Depois de executar tudo o que precisava na CLI do CakePHP, remova do arquivo `config/app.php` todos os valores das variáveis.
+Nesse caso, defina os valores temporariamente no `config/app_local.php` (ex.: `'Datasources' => ['default' => ['password' => '...']]`), somente durante o processo de deploy. Depois de executar tudo o que precisava na CLI do CakePHP, remova esses valores do `config/app_local.php`. Não altere o `config/app.php`.
 7. Execute as migrations do DB: `php bin/cake.php migrations migrate`
 8. Execute  os passos da seção "Catálogo de senhas insegura".
 9. Permissões de acesso
