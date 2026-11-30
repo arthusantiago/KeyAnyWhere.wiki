@@ -53,7 +53,7 @@ composer install --no-dev --optimize-autoloader --no-interaction
 The migrations of the new version update the tables; the cache may still hold the old table structure.
 
 ```bash
-sudo -u www-data kaw-cake migrations migrate --no-lock
+sudo -u www-data kaw-cake migrations migrate
 ```
 
 ```bash

@@ -11,10 +11,10 @@ The `kaw-cake` command must work, as in [Environment Variables](Environment-Vari
 Migrations are versioned scripts in `config/Migrations/`. Running them again later is safe: only the ones not applied yet run. That is also how an [upgrade](Upgrading) updates the database.
 
 ```bash
-sudo -u www-data kaw-cake migrations migrate --no-lock
+sudo -u www-data kaw-cake migrations migrate
 ```
 
-The output lists each migration and ends with `All Done.` `--no-lock` stops the command from writing a schema snapshot (`config/Migrations/schema-dump-default.lock`) into the code folder, which is read-only for `www-data`; the snapshot is only used in development.
+The output lists each migration and ends with `All Done.` Outside development, KeyAnyWhere skips the schema snapshot (`config/Migrations/schema-dump-default.lock`) that the command would otherwise write into the code folder, which is read-only for `www-data`; the snapshot is only used in development.
 
 ## 2. Check that it worked
 
