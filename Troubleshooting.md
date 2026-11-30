@@ -16,6 +16,32 @@ sudo grep -c '^SECURITY_SALT=.\{34,\}' /etc/keyanywhere/keyanywhere.env
 
 The command prints `1` when the value is there and has at least 32 characters. If it prints `0`, generate one as in [Generating Security Keys](Generating-Security-Keys). If it prints `1` and Apache still fails, check that `/etc/apache2/envvars` loads the file ([Environment Variables](Environment-Variables), step 3).
 
+## The database refuses the connection: "server does not support SSL"
+
+**Symptom:** every page and every `kaw-cake` command fails with `server does not support SSL, but SSL was required`.
+
+**Cause:** since 2.4.1, KeyAnyWhere connects to PostgreSQL with `sslmode=require`, and this PostgreSQL has SSL turned off.
+
+**Fix:** turn SSL on in PostgreSQL (`ssl = on` in `postgresql.conf`, with a certificate; Debian ships one) and restart it:
+
+```bash
+sudo -u postgres psql -c 'ALTER SYSTEM SET ssl = on;'
+```
+
+```bash
+sudo systemctl restart postgresql
+```
+
+If the database is on the same machine and you prefer not to use SSL, lower the requirement in `config/app_local.php` ([Configuration Files](Configuration-Files)) instead:
+
+```php
+'Datasources' => [
+    'default' => [
+        'ssl_mode' => 'prefer',
+    ],
+],
+```
+
 ## "Missing or invalid CSRF cookie"
 
 **Symptom:** a form submission fails with this message.

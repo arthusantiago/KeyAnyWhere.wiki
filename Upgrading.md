@@ -98,6 +98,16 @@ git checkout PREVIOUS_TAG && composer install --no-dev --optimize-autoloader --n
 
 Replace `PREVIOUS_TAG` with the version printed by `git describe --tags` at the start, then follow [Backup and Restore](Backup-and-Restore).
 
+## Upgrading to 2.4.1 or later
+
+Since 2.4.1, the connection to PostgreSQL requires SSL (`sslmode=require`). Until 2.4.0 the setting was in a place CakePHP ignores, so a PostgreSQL without SSL was accepted, without encryption. Before upgrading, check that your database accepts SSL:
+
+```bash
+psql "host=127.0.0.1 dbname=keyanywhere user=kaw" -tAc 'SHOW ssl;'
+```
+
+If the answer is `off`, turn SSL on or set `ssl_mode` in `config/app_local.php` first, as in [Troubleshooting](Troubleshooting#the-database-refuses-the-connection-server-does-not-support-ssl). Otherwise the site stops connecting to the database right after the upgrade.
+
 ## Upgrading from a version before 2.4.0
 
 Version 2.4.0 changed how the configuration is organized, so an installation on 2.3.x or older needs a few extra steps, on top of the ones above. This section lists them in the order to do them. There are no new migrations in 2.4.0.
@@ -132,7 +142,7 @@ git diff --no-index <(git show v2.3.0:config/app.example.php) ~/app.php.before-2
 | Before 2.4.0 | Since 2.4.0 |
 |---|---|
 | `DEBUG` turned on `debug` | `config/app.php` keeps `debug` off; `DEBUG` is only read by a `config/app_local.php` made from the development example. |
-| `DB_DEFAULT_SSLMODE` | Removed. It never had an effect (CakePHP didn't read it where it was set): the connection uses PostgreSQL's default, `prefer`, which encrypts whenever the server accepts SSL. |
+| `DB_DEFAULT_SSLMODE` | Removed. It never had an effect (CakePHP didn't read it where it was set). Since 2.4.1 the connection requires SSL; see below. |
 | — | `DB_DEFAULT_PORT` (default `5432`). |
 | `EMAIL_TRANSPORT_DEFAULT_URL` | Replaced by `EMAIL_TRANSPORT_DEFAULT_HOST`, `_PORT`, `_TLS`, `_USER`, `_PASSWORD` and `EMAIL_DEFAULT_FROM`. The core doesn't send e-mail yet. |
 | `LOG_DEBUG_URL`, `LOG_ERROR_URL` | Removed: logs are one JSON file per level ([Logs and Security Events](Logs-and-Security-Events)). Change them in `config/app_local.php`. |

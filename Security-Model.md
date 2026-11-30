@@ -12,6 +12,7 @@ KeyAnyWhere doesn't hash the secrets it stores, because it must show them back t
 |---|---|
 | Entry title, username, password, link and notes; category name; each user's 2FA secret | Encrypted with libsodium `crypto_secretbox` (XSalsa20-Poly1305), key `KEY_CRIPTOGRAFIC`. Each value gets a fresh random nonce, so the same text encrypted twice gives different results. |
 | User passwords | Hashed with bcrypt. They can't be read back, not even by the administrator. |
+| Connection to the database | TLS required (`sslmode=require`, since 2.4.1). The server certificate is not checked; to check it, set `ssl_mode` to `verify-full` and `ssl_ca` in `config/app_local.php`. |
 | Sessions | Stored in the database (`sessions` table), with user agent and last activity, so a user can see and end each one. Sessions idle for more than a day are purged. |
 
 The key is outside the database (an environment variable), so a stolen database dump alone reveals no secret. Whoever has **both** the dump and the key can read everything: keep them apart ([Backup and Restore](Backup-and-Restore)).
