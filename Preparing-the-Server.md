@@ -65,6 +65,14 @@ psql "host=127.0.0.1 dbname=keyanywhere user=kaw" -c 'SELECT current_user, versi
 
 The output shows `kaw` and the PostgreSQL version.
 
+KeyAnyWhere encrypts the connection to PostgreSQL whenever the server accepts SSL (PostgreSQL's default `sslmode=prefer`). Debian's package turns SSL on by default, with a self-signed certificate. Check it:
+
+```bash
+psql "host=127.0.0.1 dbname=keyanywhere user=kaw" -tAc 'SHOW ssl;'
+```
+
+The answer should be `on`. With the database on another machine, SSL matters even more: keep it on.
+
 ## Next step
 
 [Installing KeyAnyWhere](Installing-KeyAnyWhere)

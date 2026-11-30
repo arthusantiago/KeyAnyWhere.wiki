@@ -11,6 +11,9 @@ The code must be installed as in [Installing KeyAnyWhere](Installing-KeyAnyWhere
 
 ## 1. Create the environment file
 
+> [!WARNING]
+> Upgrading an existing installation? Don't run the block below: it generates **new** keys, and a new `KEY_CRIPTOGRAFIC` makes every stored secret unreadable. Write the file by hand with the values you already use, in the same format.
+
 This step asks for the database password (typing is hidden), generates the three [security keys](Generating-Security-Keys) and writes everything to the file. Only `root` can change it, and only the group `www-data` (Apache) can read it.
 
 Type the database password of the `kaw` user (avoid quotes in it):
